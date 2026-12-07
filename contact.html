@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Liquor de Bean 방문 예약, 퇴근 후 소규모 모임, 공간 대관 및 브랜드 협업 문의 페이지입니다.">
+  <title>Contact | Liquor de Bean</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/flatpickr/dist/flatpickr.min.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/contact.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Liquor de Bean</a>
+
+      <nav class="gnb" id="gnb" aria-label="주 메뉴">
+        <ul class="nav-list">
+          <li><a href="index.html#story">Story</a></li>
+          <li><a href="index.html#signature">Signature</a></li>
+          <li><a href="index.html#menu">Menu</a></li>
+          <li><a href="index.html#visit">Visit</a></li>
+          <li><a href="contact.html" class="is-current">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="다크모드 전환">
+          Night
+        </button>
+        <button type="button" id="menuToggle" class="hamburger-btn" aria-label="모바일 메뉴 열기" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-banner">
+      <div class="container">
+        <span class="section-label">CONTACT &amp; RESERVATION</span>
+        <h1 class="page-title">문의 및 예약하기</h1>
+        <p class="page-desc">
+          낮 시간대 방문 문의부터 퇴근 후 나이트 예약, 공간 대관 및 브랜드 협업까지 편하게 남겨 주세요.
+        </p>
+      </div>
+    </section>
+
+    <section class="section contact-section">
+      <div class="container contact-grid">
+        <aside class="contact-info-box">
+          <h2 class="info-box-title">Visit Liquor de Bean</h2>
+          <dl class="info-list">
+            <div class="info-row">
+              <dt>위치</dt>
+              <dd>서울특별시 성동구 연무장길 42, 2층 (가상 주소)</dd>
+            </div>
+            <div class="info-row">
+              <dt>Day 타임</dt>
+              <dd>11:00 – 18:00 (전 연령 이용 가능 · 일반 커피 &amp; 디저트)</dd>
+            </div>
+            <div class="info-row">
+              <dt>Night 타임</dt>
+              <dd>18:00 – 23:00 (만 19세 이상 성인 전용 · 일반/주류 커피)</dd>
+            </div>
+            <div class="info-row">
+              <dt>전화</dt>
+              <dd>02-1234-5678</dd>
+            </div>
+            <div class="info-row">
+              <dt>이메일</dt>
+              <dd>hello@liquordebean.kr</dd>
+            </div>
+          </dl>
+          <p class="visit-notice">
+            ※ 나이트 타임 예약 및 주류 메뉴 주문 시 신분증을 반드시 지참해 주세요.
+          </p>
+        </aside>
+
+        <div class="contact-form-box">
+          <h2 class="form-box-title">문의 작성</h2>
+          <form id="contactForm" class="contact-form" novalidate>
+            <div class="form-group">
+              <label for="userName">이름 <span class="required">*</span></label>
+              <input type="text" id="userName" name="userName" placeholder="홍길동" autocomplete="name">
+              <p class="error-msg" id="userNameError"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="userEmail">이메일 <span class="required">*</span></label>
+              <input type="email" id="userEmail" name="userEmail" placeholder="example@domain.com" autocomplete="email">
+              <p class="error-msg" id="userEmailError"></p>
+            </div>
+
+            <div class="form-group">
+              <label for="userPhone">연락처 <span class="required">*</span></label>
+              <input type="tel" id="userPhone" name="userPhone" placeholder="010-1234-5678" autocomplete="tel">
+              <p class="error-msg" id="userPhoneError"></p>
+            </div>
+
+            <div class="form-row-2">
+              <div class="form-group">
+                <label for="inquiryType">문의 유형 <span class="required">*</span></label>
+                <select id="inquiryType" name="inquiryType">
+                  <option value="">유형을 선택해 주세요</option>
+                  <option value="낮 방문 문의">낮 방문 문의 (Day)</option>
+                  <option value="나이트 성인 예약">나이트 예약 (Night · 성인)</option>
+                  <option value="공간 대관">공간 대관 문의</option>
+                  <option value="브랜드 협업 및 기타">브랜드 협업 및 기타</option>
+                </select>
+                <p class="error-msg" id="inquiryTypeError"></p>
+              </div>
+
+              <div class="form-group">
+                <label for="visitDate">방문·행사 희망일</label>
+                <input type="text" id="visitDate" name="visitDate" placeholder="날짜를 선택해 주세요">
+                <p class="error-msg" id="visitDateError"></p>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="inquiryMessage">문의 내용 <span class="required">*</span></label>
+              <textarea id="inquiryMessage" name="inquiryMessage" rows="5" placeholder="방문 인원, 희망 시간대 또는 문의 사항을 10자 이상 입력해 주세요."></textarea>
+              <p class="error-msg" id="inquiryMessageError"></p>
+            </div>
+
+            <div class="form-group form-checkbox">
+              <div class="checkbox-wrap">
+                <input type="checkbox" id="agreePrivacy" name="agreePrivacy">
+                <label for="agreePrivacy">개인정보 수집 및 이용에 동의합니다. (나이트 예약 시 만 19세 이상 확인) <span class="required">*</span></label>
+              </div>
+              <p class="error-msg" id="agreePrivacyError"></p>
+            </div>
+
+            <button type="submit" class="btn-primary btn-full">문의 접수하기</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-logo">Liquor de Bean</p>
+        <p class="footer-tagline">Sunlit Coffee by Day, Spirited Moments by Night</p>
+      </div>
+      <div class="footer-info">
+        <p>서울특별시 성동구 연무장길 42, 2층</p>
+        <p>Tel. 02-1234-5678 · Email. hello@liquordebean.kr</p>
+      </div>
+      <div class="footer-meta">
+        <p>Instagram @liquordebean.official</p>
+        <p class="copyright">&copy; 2026 Liquor de Bean. 본 사이트는 과제용 가상 브랜드입니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Inquiry Success Modal -->
+  <div class="modal-overlay" id="successModal" role="dialog" aria-modal="true" aria-labelledby="successModalTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeSuccessModal" aria-label="모달 닫기">&times;</button>
+      <span class="section-label">COMPLETED</span>
+      <h3 class="modal-title" id="successModalTitle">문의가 정상 접수되었습니다</h3>
+      <p class="modal-desc">남겨 주신 내용을 확인한 뒤 영업시간 내에 연락드리겠습니다.</p>
+      <dl class="modal-meta">
+        <div>
+          <dt>작성자</dt>
+          <dd id="summaryName"></dd>
+        </div>
+        <div>
+          <dt>문의 유형</dt>
+          <dd id="summaryType"></dd>
+        </div>
+        <div>
+          <dt>희망일</dt>
+          <dd id="summaryDate"></dd>
+        </div>
+      </dl>
+      <button type="button" class="btn-primary btn-full" id="confirmSuccessModal">확인</button>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr"></script>
+  <script src="https://cdn.jsdelivr.net/npm/flatpickr/dist/l10n/ko.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

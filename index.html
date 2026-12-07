@@ -1,0 +1,544 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="낮에는 스페셜티 커피와 디저트를, 밤에는 성인을 위한 팔각 소주 커피와 주류 커피를 선보이는 감성 카페 Liquor de Bean입니다.">
+  <title>Liquor de Bean | Day to Night 감성 카페</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
+  <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+  <link rel="stylesheet" href="css/reset.css">
+  <link rel="stylesheet" href="css/common.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">Liquor de Bean</a>
+
+      <nav class="gnb" id="gnb" aria-label="주 메뉴">
+        <ul class="nav-list">
+          <li><a href="#story">Story</a></li>
+          <li><a href="#signature">Signature</a></li>
+          <li><a href="#menu">Menu</a></li>
+          <li><a href="#visit">Visit</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="themeToggle" class="theme-toggle" aria-label="다크모드 전환">
+          Night
+        </button>
+        <button type="button" id="menuToggle" class="hamburger-btn" aria-label="모바일 메뉴 열기" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Section 1: Hero -->
+    <section id="hero" class="hero-section">
+      <div class="hero-overlay"></div>
+      <div class="container hero-content" data-aos="fade-up">
+        <p class="hero-badge">DAY 11:00–18:00 Coffee &amp; Dessert · NIGHT 18:00–23:00 Adult Only</p>
+        <h1 class="hero-title">Sunlit Coffee by Day,<br>Spirited Moments by Night</h1>
+        <p class="hero-desc">
+          낮에는 햇살 아래 여유로운 한 잔을, 밤에는 향신료와 전통 증류주가 어우러진
+          시그니처 주류 커피로 하루를 마무리하는 공간, Liquor de Bean입니다.
+        </p>
+        <div class="hero-cta">
+          <a href="#signature" class="btn-primary">시그니처 보기</a>
+          <a href="contact.html" class="btn-outline">방문 &amp; 대관 문의</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Brand Story -->
+    <section id="story" class="section story-section">
+      <div class="container story-grid">
+        <figure class="story-media" data-aos="fade-right">
+          <img src="images/brand-story.jpg" alt="따뜻한 우드 톤의 Liquor de Bean 커피 바 전경">
+        </figure>
+
+        <div class="story-text" data-aos="fade-left">
+          <span class="section-label">BRAND STORY</span>
+          <h2 class="section-title">술(Liquor)과 원두(Bean)가<br>가장 자연스럽게 만나는 시간</h2>
+          <p class="story-desc">
+            Liquor de Bean은 일상적인 카페와 바의 경계에 선 공간입니다.
+            낮에는 누구나 편하게 머물며 스페셜티 커피와 수제 디저트를 즐길 수 있도록 밝고 정돈된 무드를 유지하고,
+            저녁 6시 이후에는 성인을 대상으로 일반 커피와 가벼운 주류 커피를 함께 선보입니다.
+          </p>
+          <p class="story-desc">
+            퇴근 후 술집은 부담스럽고 일반 카페는 아쉬운 날, 차분한 조명 아래서
+            기분 좋게 하루를 닫을 수 있는 한 잔을 제안합니다.
+          </p>
+
+          <ul class="story-values">
+            <li>
+              <strong>01. Daylight Mood</strong>
+              <span>낮에도 오래 머물고 싶은 채광과 우드 톤 인테리어</span>
+            </li>
+            <li>
+              <strong>02. Infusion</strong>
+              <span>팔각과 전통 증류주, 커피 베이스의 섬세한 향 배합</span>
+            </li>
+            <li>
+              <strong>03. Balance</strong>
+              <span>과하지 않은 도수와 6종의 수제 디저트 페어링</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Signature Spotlight (Swiper.js) -->
+    <section id="signature" class="section signature-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-label">SIGNATURE · NIGHT ONLY</span>
+          <h2 class="section-title">팔각 소주 커피 (Star Anise Soju Coffee)</h2>
+          <p class="section-subtitle">
+            은은한 팔각 향을 입힌 전통 증류식 소주에 진하고 달콤한 하우스 스위트 커피 베이스를 블렌딩한 대표 메뉴입니다.
+          </p>
+        </div>
+
+        <div class="swiper signature-swiper" data-aos="fade-up">
+          <div class="swiper-wrapper">
+            <article class="swiper-slide signature-slide">
+              <div class="slide-media">
+                <img src="images/sig-anise.jpg" alt="팔각(스타아니스) 향신료 클로즈업">
+              </div>
+              <div class="slide-body">
+                <span class="slide-step">STEP 01 · INFUSION</span>
+                <h3 class="slide-title">팔각(Star Anise)의 은은한 스파이시 노트</h3>
+                <p class="slide-desc">
+                  강하게 튀지 않도록 저온에서 천천히 우려낸 팔각 향이 첫 모금에서
+                  달콤하고 이국적인 아로마를 열어 줍니다.
+                </p>
+              </div>
+            </article>
+
+            <article class="swiper-slide signature-slide">
+              <div class="slide-media">
+                <img src="images/sig-soju.jpg" alt="투명한 잔에 담긴 전통 증류식 소주">
+              </div>
+              <div class="slide-body">
+                <span class="slide-step">STEP 02 · SPIRIT</span>
+                <h3 class="slide-title">깔끔한 피니시의 전통 증류식 소주</h3>
+                <p class="slide-desc">
+                  인공 감미료가 없는 국내산 증류식 소주를 베이스로 사용해
+                  커피의 고소한 산미와 깔끔하게 어우러집니다.
+                </p>
+              </div>
+            </article>
+
+            <article class="swiper-slide signature-slide">
+              <div class="slide-media">
+                <img src="images/sig-coffee.jpg" alt="진하게 추출된 하우스 스위트 커피 베이스">
+              </div>
+              <div class="slide-body">
+                <span class="slide-step">STEP 03 · BLENDING</span>
+                <h3 class="slide-title">진하고 부드러운 하우스 스위트 커피 베이스</h3>
+                <p class="slide-desc">
+                  다크 로스팅 원두와 크리미한 단맛이 알코올 특유의 날카로움을 감싸며
+                  부드러운 목 넘김을 완성합니다.
+                </p>
+              </div>
+            </article>
+
+            <article class="swiper-slide signature-slide">
+              <div class="slide-media">
+                <img src="images/sig-final.jpg" alt="얼음과 팔각 가니쉬가 올라간 완성된 팔각 소주 커피">
+              </div>
+              <div class="slide-body">
+                <span class="slide-step">STEP 04 · TASTING NOTE</span>
+                <h3 class="slide-title">ABV 약 7% · 다크 초콜릿 테린느와 최고의 궁합</h3>
+                <p class="slide-desc">
+                  가벼운 도수로 주류 커피 입문자도 부담 없이 즐길 수 있으며,
+                  원하실 경우 논알코올 팔각 커피로도 변경 가능합니다.
+                </p>
+              </div>
+            </article>
+          </div>
+
+          <div class="swiper-pagination"></div>
+          <div class="swiper-button-prev" aria-label="이전 슬라이드"></div>
+          <div class="swiper-button-next" aria-label="다음 슬라이드"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 4: Menu Lineup -->
+    <section id="menu" class="section menu-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-label">MENU LINEUP</span>
+          <h2 class="section-title">Coffee, Liquor &amp; Dessert</h2>
+          <p class="section-subtitle">항목을 클릭하면 재료, 제공 시간대, 추천 페어링을 확인할 수 있습니다.</p>
+        </div>
+
+        <div class="menu-tabs" role="tablist" aria-label="메뉴 카테고리">
+          <button type="button" class="tab-btn is-active" data-category="all">All</button>
+          <button type="button" class="tab-btn" data-category="classic">Classic</button>
+          <button type="button" class="tab-btn" data-category="liquor">Liquor (Night)</button>
+          <button type="button" class="tab-btn" data-category="dessert">Dessert</button>
+        </div>
+
+        <ul class="menu-grid" id="menuGrid">
+          <!-- Classic Coffee (4) -->
+          <li class="menu-card" data-category="classic">
+            <button type="button" class="menu-item-btn"
+              data-name="하우스 아메리카노"
+              data-eng="House Americano"
+              data-price="5,000원"
+              data-time="All Day (11:00–23:00)"
+              data-abv="논알코올 (0%)"
+              data-desc="다크 초콜릿과 견과류의 고소한 밸런스가 돋보이는 시그니처 원두 에스프레소."
+              data-pairing="시나몬 휘낭시에, 바스크 치즈케이크">
+              <span class="menu-top">
+                <span class="menu-tag">CLASSIC</span>
+                <strong class="menu-price">5,000원</strong>
+              </span>
+              <strong class="menu-name">하우스 아메리카노</strong>
+              <span class="menu-eng">House Americano</span>
+              <span class="menu-short">고소한 견과류 노트와 깔끔한 끝맛</span>
+            </button>
+          </li>
+
+          <li class="menu-card" data-category="classic">
+            <button type="button" class="menu-item-btn"
+              data-name="바닐라 빈 라떼"
+              data-eng="Vanilla Bean Latte"
+              data-price="5,800원"
+              data-time="All Day (11:00–23:00)"
+              data-abv="논알코올 (0%)"
+              data-desc="매장에서 직접 끓인 마다가스카르 바닐라 빈 시럽과 부드러운 스팀 밀크의 조화."
+              data-pairing="솔티드 카라멜 브라우니">
+              <span class="menu-top">
+                <span class="menu-tag">CLASSIC</span>
+                <strong class="menu-price">5,800원</strong>
+              </span>
+              <strong class="menu-name">바닐라 빈 라떼</strong>
+              <span class="menu-eng">Vanilla Bean Latte</span>
+              <span class="menu-short">수제 바닐라 빈 시럽의 깊은 단맛</span>
+            </button>
+          </li>
+
+          <li class="menu-card" data-category="classic">
+            <button type="button" class="menu-item-btn"
+              data-name="플랫 화이트"
+              data-eng="Flat White"
+              data-price="5,500원"
+              data-time="All Day (11:00–23:00)"
+              data-abv="논알코올 (0%)"
+              data-desc="리스트레토 더블 샷에 벨벳 같은 마이크로폼을 얇게 얹어 진한 커피 풍미를 살린 라떼."
+              data-pairing="에스프레소 티라미수">
+              <span class="menu-top">
+                <span class="menu-tag">CLASSIC</span>
+                <strong class="menu-price">5,500원</strong>
+              </span>
+              <strong class="menu-name">플랫 화이트</strong>
+              <span class="menu-eng">Flat White</span>
+              <span class="menu-short">진한 리스트레토와 부드러운 우유 밸런스</span>
+            </button>
+          </li>
+
+          <li class="menu-card" data-category="classic">
+            <button type="button" class="menu-item-btn"
+              data-name="크림 아인슈페너"
+              data-eng="Cream Einspanner"
+              data-price="6,200원"
+              data-time="All Day (11:00–23:00)"
+              data-abv="논알코올 (0%)"
+              data-desc="산뜻한 블랙 커피 위로 쫀쫀한 수제 생크림과 코코아 파우더를 올린 클래식 메뉴."
+              data-pairing="무화과 크림치즈 크래커">
+              <span class="menu-top">
+                <span class="menu-tag">CLASSIC</span>
+                <strong class="menu-price">6,200원</strong>
+              </span>
+              <strong class="menu-name">크림 아인슈페너</strong>
+              <span class="menu-eng">Cream Einspanner</span>
+              <span class="menu-short">쫀쫀한 수제 크림과 진한 블랙 커피</span>
+            </button>
+          </li>
+
+          <!-- Liquor Coffee (3) -->
+          <li class="menu-card is-signature" data-category="liquor">
+            <button type="button" class="menu-item-btn"
+              data-name="팔각 소주 커피"
+              data-eng="Star Anise Soju Coffee"
+              data-price="7,800원"
+              data-time="Night Only (18:00–23:00 · 성인 전용)"
+              data-abv="약 7% (논알코올 변경 가능)"
+              data-desc="팔각을 인퓨징한 전통 증류식 소주와 진하고 달콤한 하우스 스위트 커피 베이스를 블렌딩한 대표 시그니처."
+              data-pairing="다크 초콜릿 테린느, 무화과 크림치즈 크래커">
+              <span class="menu-top">
+                <span class="menu-tag tag-liquor">SIGNATURE · NIGHT</span>
+                <strong class="menu-price">7,800원</strong>
+              </span>
+              <strong class="menu-name">팔각 소주 커피</strong>
+              <span class="menu-eng">Star Anise Soju Coffee</span>
+              <span class="menu-short">팔각 인퓨징 증류식 소주 + 스위트 커피</span>
+            </button>
+          </li>
+
+          <li class="menu-card" data-category="liquor">
+            <button type="button" class="menu-item-btn"
+              data-name="에스프레소 마티니 라떼"
+              data-eng="Espresso Martini Latte"
+              data-price="8,500원"
+              data-time="Night Only (18:00–23:00 · 성인 전용)"
+              data-abv="약 8%"
+              data-desc="갓 추출한 에스프레소에 보드카와 커피 리큐르를 셰이킹해 풍부한 크레마를 살린 나이트 메뉴."
+              data-pairing="에스프레소 티라미수">
+              <span class="menu-top">
+                <span class="menu-tag tag-liquor">LIQUOR · NIGHT</span>
+                <strong class="menu-price">8,500원</strong>
+              </span>
+              <strong class="menu-name">에스프레소 마티니 라떼</strong>
+              <span class="menu-eng">Espresso Martini Latte</span>
+              <span class="menu-short">에스프레소와 커피 리큐르의 묵직한 풍미</span>
+            </button>
+          </li>
+
+          <li class="menu-card" data-category="liquor">
+            <button type="button" class="menu-item-btn"
+              data-name="위스키 크림 라떼"
+              data-eng="Whisky Cream Latte"
+              data-price="8,800원"
+              data-time="Night Only (18:00–23:00 · 성인 전용)"
+              data-abv="약 6.5%"
+              data-desc="오크 향이 은은한 버번 위스키를 라떼에 녹이고 바닐라 크림을 올려 부드럽게 즐기는 아이리시 스타일 커피."
+              data-pairing="솔티드 카라멜 브라우니">
+              <span class="menu-top">
+                <span class="menu-tag tag-liquor">LIQUOR · NIGHT</span>
+                <strong class="menu-price">8,800원</strong>
+              </span>
+              <strong class="menu-name">위스키 크림 라떼</strong>
+              <span class="menu-eng">Whisky Cream Latte</span>
+              <span class="menu-short">은은한 버번 오크 향과 바닐라 크림</span>
+            </button>
+          </li>
+
+          <!-- Dessert (6) -->
+          <li class="menu-card" data-category="dessert">
+            <button type="button" class="menu-item-btn"
+              data-name="에스프레소 티라미수"
+              data-eng="Espresso Tiramisu"
+              data-price="7,000원"
+              data-time="All Day (11:00–23:00)"
+              data-abv="논알코올"
+              data-desc="하우스 에스프레소를 적신 사보이아르디 시트에 진한 마스카포네 크림을 층층이 올린 수제 티라미수."
+              data-pairing="플랫 화이트, 에스프레소 마티니 라떼">
+              <span class="menu-top">
+                <span class="menu-tag tag-dessert">DESSERT</span>
+                <strong class="menu-price">7,000원</strong>
+              </span>
+              <strong class="menu-name">에스프레소 티라미수</strong>
+              <span class="menu-eng">Espresso Tiramisu</span>
+              <span class="menu-short">진한 마스카포네와 에스프레소 시트</span>
+            </button>
+          </li>
+
+          <li class="menu-card" data-category="dessert">
+            <button type="button" class="menu-item-btn"
+              data-name="다크 초콜릿 테린느"
+              data-eng="Dark Chocolate Terrine"
+              data-price="6,500원"
+              data-time="All Day (11:00–23:00)"
+              data-abv="논알코올"
+              data-desc="발로나 70% 다크 커버춰 초콜릿으로 꾸덕하게 구워낸 시그니처 페어링 디저트."
+              data-pairing="팔각 소주 커피, 하우스 아메리카노">
+              <span class="menu-top">
+                <span class="menu-tag tag-dessert">DESSERT</span>
+                <strong class="menu-price">6,500원</strong>
+              </span>
+              <strong class="menu-name">다크 초콜릿 테린느</strong>
+              <span class="menu-eng">Dark Chocolate Terrine</span>
+              <span class="menu-short">꾸덕한 70% 다크 초콜릿의 깊은 여운</span>
+            </button>
+          </li>
+
+          <li class="menu-card" data-category="dessert">
+            <button type="button" class="menu-item-btn"
+              data-name="바스크 치즈케이크"
+              data-eng="Basque Cheesecake"
+              data-price="6,800원"
+              data-time="All Day (11:00–23:00)"
+              data-abv="논알코올"
+              data-desc="고온에서 캐러멜라이징한 겉면과 촉촉하게 녹아내리는 크림치즈 속살의 대비가 매력적인 케이크."
+              data-pairing="하우스 아메리카노, 위스키 크림 라떼">
+              <span class="menu-top">
+                <span class="menu-tag tag-dessert">DESSERT</span>
+                <strong class="menu-price">6,800원</strong>
+              </span>
+              <strong class="menu-name">바스크 치즈케이크</strong>
+              <span class="menu-eng">Basque Cheesecake</span>
+              <span class="menu-short">촉촉한 식감과 고소한 스모키 캐러멜</span>
+            </button>
+          </li>
+
+          <li class="menu-card" data-category="dessert">
+            <button type="button" class="menu-item-btn"
+              data-name="시나몬 휘낭시에"
+              data-eng="Cinnamon Financier"
+              data-price="3,800원"
+              data-time="All Day (11:00–23:00)"
+              data-abv="논알코올"
+              data-desc="태운 버터(브라운 버터)의 고소함에 은은한 시나몬 슈가를 더한 겉바속촉 구움과자."
+              data-pairing="하우스 아메리카노, 팔각 소주 커피">
+              <span class="menu-top">
+                <span class="menu-tag tag-dessert">DESSERT</span>
+                <strong class="menu-price">3,800원</strong>
+              </span>
+              <strong class="menu-name">시나몬 휘낭시에</strong>
+              <span class="menu-eng">Cinnamon Financier</span>
+              <span class="menu-short">브라운 버터와 시나몬 향의 구움과자</span>
+            </button>
+          </li>
+
+          <li class="menu-card" data-category="dessert">
+            <button type="button" class="menu-item-btn"
+              data-name="솔티드 카라멜 브라우니"
+              data-eng="Salted Caramel Brownie"
+              data-price="6,200원"
+              data-time="All Day (11:00–23:00)"
+              data-abv="논알코올"
+              data-desc="진한 초콜릿 브라우니 위에 말돈 소금을 곁들인 수제 솔티드 카라멜 소스를 더한 메뉴."
+              data-pairing="바닐라 빈 라떼, 위스키 크림 라떼">
+              <span class="menu-top">
+                <span class="menu-tag tag-dessert">DESSERT</span>
+                <strong class="menu-price">6,200원</strong>
+              </span>
+              <strong class="menu-name">솔티드 카라멜 브라우니</strong>
+              <span class="menu-eng">Salted Caramel Brownie</span>
+              <span class="menu-short">단짠 카라멜과 쫀득한 다크 브라우니</span>
+            </button>
+          </li>
+
+          <li class="menu-card" data-category="dessert">
+            <button type="button" class="menu-item-btn"
+              data-name="무화과 크림치즈 크래커"
+              data-eng="Fig Cream Cheese Cracker"
+              data-price="7,500원"
+              data-time="All Day (11:00–23:00)"
+              data-abv="논알코올"
+              data-desc="바삭한 통밀 크래커에 부드러운 크림치즈, 건무화과, 꿀과 호두를 올린 가벼운 페어링 플레이트."
+              data-pairing="팔각 소주 커피, 크림 아인슈페너">
+              <span class="menu-top">
+                <span class="menu-tag tag-dessert">DESSERT</span>
+                <strong class="menu-price">7,500원</strong>
+              </span>
+              <strong class="menu-name">무화과 크림치즈 크래커</strong>
+              <span class="menu-eng">Fig Cream Cheese Cracker</span>
+              <span class="menu-short">퇴근 후 가볍게 곁들이는 핑거 페어링</span>
+            </button>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Section 5: Space & Visit -->
+    <section id="visit" class="section visit-section">
+      <div class="container">
+        <div class="section-header" data-aos="fade-up">
+          <span class="section-label">SPACE &amp; VISIT</span>
+          <h2 class="section-title">낮의 햇살과 밤의 조명 사이</h2>
+        </div>
+
+        <div class="visit-grid">
+          <div class="visit-gallery" data-aos="fade-right">
+            <figure class="gallery-item">
+              <img src="images/space-day.jpg" alt="채광이 들어오는 Liquor de Bean 낮 시간대 좌석">
+              <figcaption>DAY · 11:00–18:00</figcaption>
+            </figure>
+            <figure class="gallery-item">
+              <img src="images/space-night.jpg" alt="따뜻한 간접 조명이 켜진 Liquor de Bean 저녁 공간">
+              <figcaption>NIGHT · 18:00–23:00</figcaption>
+            </figure>
+          </div>
+
+          <div class="visit-info-card" data-aos="fade-left">
+            <h3 class="visit-card-title">Store Information</h3>
+            <dl class="info-list">
+              <div class="info-row">
+                <dt>Address</dt>
+                <dd>서울특별시 성동구 연무장길 42, 2층 (가상 주소)</dd>
+              </div>
+              <div class="info-row">
+                <dt>Day Hours</dt>
+                <dd>매일 11:00 – 18:00 (일반 커피 &amp; 디저트 · 전 연령)</dd>
+              </div>
+              <div class="info-row">
+                <dt>Night Hours</dt>
+                <dd>매일 18:00 – 23:00 (일반·주류 커피 &amp; 디저트 · 성인 전용)</dd>
+              </div>
+              <div class="info-row">
+                <dt>Phone</dt>
+                <dd>02-1234-5678</dd>
+              </div>
+              <div class="info-row">
+                <dt>Email</dt>
+                <dd>hello@liquordebean.kr</dd>
+              </div>
+            </dl>
+            <p class="visit-notice">※ 18시 이후 나이트 타임 이용 및 주류 커피 주문 시 신분증 확인이 진행됩니다.</p>
+            <a href="contact.html" class="btn-primary btn-full">예약 &amp; 대관 문의하기</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-logo">Liquor de Bean</p>
+        <p class="footer-tagline">Sunlit Coffee by Day, Spirited Moments by Night</p>
+      </div>
+      <div class="footer-info">
+        <p>서울특별시 성동구 연무장길 42, 2층</p>
+        <p>Tel. 02-1234-5678 · Email. hello@liquordebean.kr</p>
+      </div>
+      <div class="footer-meta">
+        <p>Instagram @liquordebean.official</p>
+        <p class="copyright">&copy; 2026 Liquor de Bean. 본 사이트는 과제용 가상 브랜드입니다.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Menu Detail Modal -->
+  <div class="modal-overlay" id="menuModal" role="dialog" aria-modal="true" aria-labelledby="modalMenuTitle">
+    <div class="modal-box">
+      <button type="button" class="modal-close" id="closeMenuModal" aria-label="모달 닫기">&times;</button>
+      <p class="modal-eng" id="modalMenuEng"></p>
+      <h3 class="modal-title" id="modalMenuTitle"></h3>
+      <p class="modal-price" id="modalMenuPrice"></p>
+      <p class="modal-desc" id="modalMenuDesc"></p>
+      <dl class="modal-meta">
+        <div>
+          <dt>제공 시간</dt>
+          <dd id="modalMenuTime"></dd>
+        </div>
+        <div>
+          <dt>알코올 도수</dt>
+          <dd id="modalMenuAbv"></dd>
+        </div>
+        <div>
+          <dt>추천 페어링</dt>
+          <dd id="modalMenuPairing"></dd>
+        </div>
+      </dl>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script src="js/common.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
