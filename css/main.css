@@ -1,0 +1,466 @@
+/* Section 1: Hero (Eatanic Garden Full-Bleed Center Style) */
+.hero-section {
+  position: relative;
+  min-height: 84vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  background-image: url("../images/hero-cafe.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+}
+
+.hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.28) 0%,
+    rgba(0, 0, 0, 0.44) 50%,
+    rgba(0, 0, 0, 0.56) 100%
+  );
+  transition: background 0.3s ease;
+}
+
+body.dark-mode .hero-overlay {
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.48) 0%,
+    rgba(0, 0, 0, 0.65) 100%
+  );
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 80px 24px;
+}
+
+.hero-badge {
+  display: block;
+  font-size: 0.82rem;
+  font-weight: 400;
+  letter-spacing: 0.24em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.92);
+  margin-bottom: 18px;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: 3.7rem;
+  font-weight: 400;
+  line-height: 1.2;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 22px;
+}
+
+.hero-desc {
+  max-width: 620px;
+  margin: 0 auto 40px;
+  font-size: 0.98rem;
+  font-weight: 300;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+.hero-cta {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 14px;
+}
+
+.hero-cta .btn-primary {
+  border-color: #ffffff;
+  color: #ffffff;
+  background-color: rgba(17, 17, 17, 0.35);
+}
+
+.hero-cta .btn-primary:hover {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+/* Section 2: Brand Story */
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.05fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.story-media {
+  overflow: hidden;
+  border-radius: 0;
+}
+
+.story-media img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+}
+
+.story-text .section-title {
+  margin-bottom: 24px;
+}
+
+.story-desc {
+  color: var(--text-sub);
+  font-size: 0.95rem;
+  margin-bottom: 16px;
+}
+
+.story-values {
+  margin-top: 32px;
+  border-top: 1px solid var(--border-strong);
+}
+
+.story-values li {
+  display: grid;
+  grid-template-columns: 170px 1fr;
+  gap: 16px;
+  padding: 16px 0;
+  border-bottom: 1px solid var(--border-color);
+  align-items: baseline;
+}
+
+.story-values strong {
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--text-main);
+}
+
+.story-values span {
+  font-size: 0.9rem;
+  color: var(--text-sub);
+}
+
+/* Section 3: Signature Spotlight (Swiper) */
+.signature-section {
+  background-color: var(--bg-sub);
+  border-top: 1px solid var(--border-color);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.signature-swiper {
+  padding-bottom: 52px;
+}
+
+.signature-slide {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.slide-media img {
+  width: 100%;
+  height: 400px;
+  object-fit: cover;
+}
+
+.slide-body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 48px 52px;
+}
+
+.slide-step {
+  font-size: 0.76rem;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--accent);
+  margin-bottom: 14px;
+}
+
+.slide-title {
+  font-family: var(--font-serif);
+  font-size: 1.55rem;
+  font-weight: 400;
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+
+.slide-desc {
+  color: var(--text-sub);
+  font-size: 0.93rem;
+}
+
+.signature-swiper .swiper-button-prev,
+.signature-swiper .swiper-button-next {
+  color: var(--text-main);
+}
+
+.signature-swiper .swiper-button-prev::after,
+.signature-swiper .swiper-button-next::after {
+  font-size: 1.35rem;
+}
+
+.signature-swiper .swiper-pagination-bullet {
+  border-radius: 0;
+  width: 24px;
+  height: 2px;
+  background-color: var(--text-muted);
+}
+
+.signature-swiper .swiper-pagination-bullet-active {
+  background-color: var(--border-strong);
+}
+
+/* Section 4: Menu Lineup (Fine Dining Menu Sheet Style) */
+.menu-tabs {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 28px;
+  margin-bottom: 48px;
+  border-bottom: 1px solid var(--border-color);
+}
+
+.tab-btn {
+  position: relative;
+  padding: 12px 4px 14px;
+  font-size: 0.84rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+  transition: color 0.2s ease;
+}
+
+.tab-btn::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 0;
+  height: 2px;
+  background-color: var(--border-strong);
+  transition: width 0.25s ease;
+}
+
+.tab-btn:hover,
+.tab-btn.is-active {
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.tab-btn.is-active::after {
+  width: 100%;
+}
+
+.menu-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  column-gap: 48px;
+  row-gap: 0;
+  border-top: 1px solid var(--border-strong);
+}
+
+.menu-card.is-hidden {
+  display: none;
+}
+
+.menu-item-btn {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  height: 100%;
+  text-align: left;
+  padding: 26px 8px;
+  border-radius: 0;
+  background-color: transparent;
+  border-bottom: 1px solid var(--border-color);
+  transition: background-color 0.2s ease, padding-left 0.2s ease;
+}
+
+.menu-item-btn:hover {
+  background-color: var(--bg-sub);
+  padding-left: 16px;
+}
+
+.menu-card.is-signature .menu-name {
+  color: var(--accent);
+}
+
+.menu-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  width: 100%;
+  margin-bottom: 8px;
+}
+
+.menu-tag {
+  font-size: 0.72rem;
+  font-weight: 500;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.menu-tag.tag-liquor {
+  color: var(--accent);
+}
+
+.menu-price {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  font-weight: 500;
+  color: var(--text-main);
+}
+
+.menu-name {
+  font-family: var(--font-serif);
+  font-size: 1.2rem;
+  font-weight: 500;
+  margin-bottom: 2px;
+}
+
+.menu-eng {
+  font-size: 0.78rem;
+  letter-spacing: 0.08em;
+  color: var(--text-muted);
+  margin-bottom: 8px;
+}
+
+.menu-short {
+  font-size: 0.88rem;
+  color: var(--text-sub);
+}
+
+/* Section 5: Space & Visit */
+.visit-section {
+  background-color: var(--bg-sub);
+  border-top: 1px solid var(--border-color);
+}
+
+.visit-grid {
+  display: grid;
+  grid-template-columns: 1.15fr 1fr;
+  gap: 48px;
+  align-items: start;
+}
+
+.visit-gallery {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.gallery-item {
+  position: relative;
+  border-radius: 0;
+  overflow: hidden;
+}
+
+.gallery-item img {
+  width: 100%;
+  height: 420px;
+  object-fit: cover;
+}
+
+.gallery-item figcaption {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  padding: 8px 16px;
+  background-color: rgba(17, 17, 17, 0.8);
+  color: #ffffff;
+  font-size: 0.74rem;
+  letter-spacing: 0.14em;
+}
+
+.visit-info-card {
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: 0;
+  padding: 40px 36px;
+}
+
+.visit-card-title {
+  font-family: var(--font-serif);
+  font-size: 1.45rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 24px;
+}
+
+/* Responsive: Tablet (<= 1023px) */
+@media (max-width: 1023px) {
+  .hero-title {
+    font-size: 2.8rem;
+  }
+
+  .story-grid,
+  .visit-grid {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .story-media img {
+    height: 380px;
+  }
+
+  .slide-body {
+    padding: 36px 32px;
+  }
+}
+
+/* Responsive: Mobile (<= 767px) */
+@media (max-width: 767px) {
+  .hero-section {
+    min-height: 76vh;
+  }
+
+  .hero-title {
+    font-size: 2.05rem;
+  }
+
+  .story-values li {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .signature-slide {
+    grid-template-columns: 1fr;
+  }
+
+  .slide-media img {
+    height: 240px;
+  }
+
+  .slide-body {
+    padding: 28px 22px;
+  }
+
+  .menu-tabs {
+    gap: 18px;
+  }
+
+  .menu-grid,
+  .visit-gallery {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item img {
+    height: 260px;
+  }
+
+  .visit-info-card {
+    padding: 28px 22px;
+  }
+}
