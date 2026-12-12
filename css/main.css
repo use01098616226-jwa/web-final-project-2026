@@ -1,7 +1,22 @@
-/* Section 1: Hero (Eatanic Garden Full-Bleed Center Style) */
+/* Full-Page Section Sizing on PC */
+@media (min-width: 1024px) {
+  .story-section,
+  .signature-section,
+  .visit-section {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+  }
+
+  .menu-section {
+    min-height: 100vh;
+  }
+}
+
+/* Section 1: Hero */
 .hero-section {
   position: relative;
-  min-height: 84vh;
+  min-height: 100vh;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -10,6 +25,7 @@
   background-size: cover;
   background-position: center;
   color: #ffffff;
+  padding-top: 78px;
 }
 
 .hero-overlay {
@@ -17,9 +33,9 @@
   inset: 0;
   background: linear-gradient(
     to bottom,
-    rgba(0, 0, 0, 0.28) 0%,
+    rgba(0, 0, 0, 0.34) 0%,
     rgba(0, 0, 0, 0.44) 50%,
-    rgba(0, 0, 0, 0.56) 100%
+    rgba(0, 0, 0, 0.58) 100%
   );
   transition: background 0.3s ease;
 }
@@ -27,8 +43,8 @@
 body.dark-mode .hero-overlay {
   background: linear-gradient(
     to bottom,
-    rgba(0, 0, 0, 0.48) 0%,
-    rgba(0, 0, 0, 0.65) 100%
+    rgba(0, 0, 0, 0.5) 0%,
+    rgba(0, 0, 0, 0.68) 100%
   );
 }
 
@@ -37,7 +53,7 @@ body.dark-mode .hero-overlay {
   z-index: 1;
   max-width: 860px;
   margin: 0 auto;
-  padding: 80px 24px;
+  padding: 64px 24px;
 }
 
 .hero-badge {
@@ -78,7 +94,7 @@ body.dark-mode .hero-overlay {
 .hero-cta .btn-primary {
   border-color: #ffffff;
   color: #ffffff;
-  background-color: rgba(17, 17, 17, 0.35);
+  background-color: rgba(17, 17, 17, 0.38);
 }
 
 .hero-cta .btn-primary:hover {
@@ -218,13 +234,13 @@ body.dark-mode .hero-overlay {
   background-color: var(--border-strong);
 }
 
-/* Section 4: Menu Lineup (Fine Dining Menu Sheet Style) */
+/* Section 4: Menu Lineup (Card Boxes + Smooth Tab Transition) */
 .menu-tabs {
   display: flex;
   justify-content: center;
   flex-wrap: wrap;
   gap: 28px;
-  margin-bottom: 48px;
+  margin-bottom: 40px;
   border-bottom: 1px solid var(--border-color);
 }
 
@@ -236,7 +252,7 @@ body.dark-mode .hero-overlay {
   letter-spacing: 0.14em;
   text-transform: uppercase;
   color: var(--text-muted);
-  transition: color 0.2s ease;
+  transition: color 0.25s ease;
 }
 
 .tab-btn::after {
@@ -247,7 +263,7 @@ body.dark-mode .hero-overlay {
   width: 0;
   height: 2px;
   background-color: var(--border-strong);
-  transition: width 0.25s ease;
+  transition: width 0.3s ease;
 }
 
 .tab-btn:hover,
@@ -263,9 +279,15 @@ body.dark-mode .hero-overlay {
 .menu-grid {
   display: grid;
   grid-template-columns: repeat(2, 1fr);
-  column-gap: 48px;
-  row-gap: 0;
-  border-top: 1px solid var(--border-strong);
+  gap: 20px;
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity 0.28s ease, transform 0.28s ease;
+}
+
+.menu-grid.is-switching {
+  opacity: 0;
+  transform: translateY(10px);
 }
 
 .menu-card.is-hidden {
@@ -279,16 +301,22 @@ body.dark-mode .hero-overlay {
   width: 100%;
   height: 100%;
   text-align: left;
-  padding: 26px 8px;
+  padding: 26px 28px;
   border-radius: 0;
-  background-color: transparent;
-  border-bottom: 1px solid var(--border-color);
-  transition: background-color 0.2s ease, padding-left 0.2s ease;
+  background-color: var(--bg-card);
+  border: 1px solid var(--border-color);
+  transition: background-color 0.25s ease, border-color 0.25s ease, transform 0.25s ease;
 }
 
-.menu-item-btn:hover {
-  background-color: var(--bg-sub);
-  padding-left: 16px;
+.menu-item-btn:hover,
+.menu-item-btn.is-selected {
+  background-color: var(--bg-card-hover);
+  border-color: var(--accent);
+  transform: translateY(-2px);
+}
+
+.menu-card.is-signature .menu-item-btn {
+  border-color: var(--accent);
 }
 
 .menu-card.is-signature .menu-name {
@@ -300,7 +328,7 @@ body.dark-mode .hero-overlay {
   justify-content: space-between;
   align-items: baseline;
   width: 100%;
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .menu-tag {
@@ -324,20 +352,21 @@ body.dark-mode .hero-overlay {
 
 .menu-name {
   font-family: var(--font-serif);
-  font-size: 1.2rem;
+  font-size: 1.22rem;
   font-weight: 500;
+  color: var(--text-main);
   margin-bottom: 2px;
 }
 
 .menu-eng {
-  font-size: 0.78rem;
+  font-size: 0.8rem;
   letter-spacing: 0.08em;
   color: var(--text-muted);
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .menu-short {
-  font-size: 0.88rem;
+  font-size: 0.9rem;
   color: var(--text-sub);
 }
 
@@ -423,7 +452,8 @@ body.dark-mode .hero-overlay {
 /* Responsive: Mobile (<= 767px) */
 @media (max-width: 767px) {
   .hero-section {
-    min-height: 76vh;
+    min-height: 82vh;
+    padding-top: 66px;
   }
 
   .hero-title {
@@ -454,6 +484,10 @@ body.dark-mode .hero-overlay {
   .menu-grid,
   .visit-gallery {
     grid-template-columns: 1fr;
+  }
+
+  .menu-item-btn {
+    padding: 22px 20px;
   }
 
   .gallery-item img {

@@ -5,32 +5,34 @@
   --font-sans: "Noto Sans KR", -apple-system, BlinkMacSystemFont, sans-serif;
 
   --bg-main: #ffffff;
-  --bg-sub: #f7f7f7;
+  --bg-sub: #f4f4f4;
   --bg-card: #ffffff;
+  --bg-card-hover: #f5f2ed;
   --text-main: #111111;
   --text-sub: #555555;
-  --text-muted: #888888;
+  --text-muted: #828282;
   --accent: #8c765a;
   --accent-hover: #111111;
-  --border-color: #e5e5e5;
+  --border-color: #e4e4e4;
   --border-strong: #111111;
-  --header-bg: rgba(255, 255, 255, 0.96);
+  --header-scrolled-bg: #ffffff;
   --error-color: #b83227;
 }
 
 body.dark-mode {
   --bg-main: #111111;
   --bg-sub: #181818;
-  --bg-card: #1c1c1c;
-  --text-main: #f2f0ec;
-  --text-sub: #b0aca6;
-  --text-muted: #7d7973;
-  --accent: #c5a880;
-  --accent-hover: #f2f0ec;
-  --border-color: #2c2c2c;
-  --border-strong: #f2f0ec;
-  --header-bg: rgba(17, 17, 17, 0.96);
-  --error-color: #e57368;
+  --bg-card: #1f1e1c;
+  --bg-card-hover: #2d2b27;
+  --text-main: #f5f3ef;
+  --text-sub: #c6c1b9;
+  --text-muted: #9b958c;
+  --accent: #c9ae85;
+  --accent-hover: #f5f3ef;
+  --border-color: #32302c;
+  --border-strong: #f5f3ef;
+  --header-scrolled-bg: rgba(17, 17, 17, 0.96);
+  --error-color: #ef8378;
 }
 
 body {
@@ -53,7 +55,7 @@ body {
 .section-header {
   text-align: center;
   max-width: 700px;
-  margin: 0 auto 60px;
+  margin: 0 auto 56px;
 }
 
 .section-label {
@@ -123,14 +125,24 @@ body {
   width: 100%;
 }
 
-/* Header & GNB */
+/* Header & GNB: Transparent Black on Top -> Solid White (or Dark) on Scroll */
 .site-header {
-  position: sticky;
+  position: fixed;
   top: 0;
+  left: 0;
+  width: 100%;
   z-index: 100;
-  background-color: var(--header-bg);
-  border-top: 4px solid var(--border-strong);
+  background-color: rgba(17, 17, 17, 0.45);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
+  color: #ffffff;
+  backdrop-filter: blur(8px);
+  transition: background-color 0.35s ease, color 0.35s ease, border-color 0.35s ease;
+}
+
+.site-header.is-scrolled {
+  background-color: var(--header-scrolled-bg);
   border-bottom: 1px solid var(--border-color);
+  color: var(--text-main);
 }
 
 .header-inner {
@@ -146,6 +158,7 @@ body {
   font-weight: 500;
   letter-spacing: 0.16em;
   text-transform: uppercase;
+  color: inherit;
 }
 
 .nav-list {
@@ -160,7 +173,7 @@ body {
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--text-main);
+  color: inherit;
   padding: 6px 0;
   transition: color 0.2s ease;
 }
@@ -172,7 +185,7 @@ body {
   bottom: 0;
   width: 0;
   height: 1px;
-  background-color: var(--border-strong);
+  background-color: currentColor;
   transition: width 0.25s ease;
 }
 
@@ -190,17 +203,27 @@ body {
 .theme-toggle {
   padding: 7px 16px;
   border-radius: 0;
-  border: 1px solid var(--border-strong);
+  border: 1px solid rgba(255, 255, 255, 0.75);
   background-color: transparent;
   font-size: 0.76rem;
   font-weight: 500;
   letter-spacing: 0.14em;
   text-transform: uppercase;
-  color: var(--text-main);
-  transition: background-color 0.2s ease, color 0.2s ease;
+  color: #ffffff;
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
 }
 
 .theme-toggle:hover {
+  background-color: #ffffff;
+  color: #111111;
+}
+
+.site-header.is-scrolled .theme-toggle {
+  border-color: var(--border-strong);
+  color: var(--text-main);
+}
+
+.site-header.is-scrolled .theme-toggle:hover {
   background-color: var(--border-strong);
   color: var(--bg-main);
 }
@@ -219,10 +242,10 @@ body {
   display: block;
   width: 100%;
   height: 1.5px;
-  background-color: var(--text-main);
+  background-color: currentColor;
 }
 
-/* Shared Info List (Hotel Table Style) */
+/* Shared Info List */
 .info-list {
   border-top: 1px solid var(--border-strong);
   margin-bottom: 24px;
@@ -257,38 +280,80 @@ body {
   margin-bottom: 28px;
 }
 
-/* Footer */
+/* Editorial Footer (Minimal Contact Layout) */
 .site-footer {
   background-color: var(--bg-sub);
   border-top: 1px solid var(--border-color);
-  padding: 60px 0;
-  font-size: 0.85rem;
+  padding: 48px 0 84px;
   color: var(--text-sub);
 }
 
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.2fr 1.2fr 1fr;
-  gap: 32px;
+.footer-editorial {
+  display: flex;
+  flex-direction: column;
 }
 
-.footer-logo {
-  font-family: var(--font-serif);
-  font-size: 1.2rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
+.footer-heading {
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 300;
+  letter-spacing: 0.34em;
   text-transform: uppercase;
   color: var(--text-main);
-  margin-bottom: 10px;
+  margin-bottom: 48px;
 }
 
-.footer-tagline {
-  font-size: 0.84rem;
+.footer-center {
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 44px;
+}
+
+.footer-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-sub-title {
+  font-size: 0.95rem;
+  font-weight: 400;
+  color: var(--text-main);
+  margin-bottom: 4px;
+}
+
+.footer-line {
+  font-size: 0.92rem;
+  font-weight: 300;
+  color: var(--text-sub);
+}
+
+.footer-note {
+  font-size: 0.86rem;
+  font-weight: 300;
   color: var(--text-muted);
 }
 
+.footer-map-link {
+  display: inline-block;
+  font-size: 0.94rem;
+  font-weight: 400;
+  color: var(--text-main);
+  padding-bottom: 3px;
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.footer-map-link:hover {
+  color: var(--accent);
+  border-bottom-color: var(--accent);
+}
+
 .copyright {
-  margin-top: 8px;
+  margin-top: 12px;
   font-size: 0.78rem;
   color: var(--text-muted);
 }
@@ -299,7 +364,7 @@ body {
   position: fixed;
   inset: 0;
   z-index: 200;
-  background-color: rgba(0, 0, 0, 0.65);
+  background-color: rgba(0, 0, 0, 0.68);
   align-items: center;
   justify-content: center;
   padding: 20px;
@@ -416,6 +481,7 @@ body {
     left: 0;
     width: 100%;
     background-color: var(--bg-main);
+    color: var(--text-main);
     border-bottom: 1px solid var(--border-color);
     padding: 24px;
   }
@@ -435,8 +501,7 @@ body {
     gap: 4px;
   }
 
-  .footer-grid {
-    grid-template-columns: 1fr;
-    gap: 24px;
+  .footer-heading {
+    margin-bottom: 32px;
   }
 }

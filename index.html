@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="낮에는 스페셜티 커피와 디저트를, 밤에는 성인을 위한 팔각 소주 커피와 주류 커피를 선보이는 감성 카페 Liquor de Bean입니다.">
+  <meta name="description" content="제주 애월에서 낮에는 스페셜티 커피와 디저트를, 밤에는 성인을 위한 팔각 소주 커피와 주류 커피를 선보이는 감성 카페 Liquor de Bean입니다.">
   <title>Liquor de Bean | Day to Night 감성 카페</title>
   <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css">
   <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
@@ -12,7 +12,7 @@
   <link rel="stylesheet" href="css/main.css">
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header" id="siteHeader">
     <div class="container header-inner">
       <a href="index.html" class="logo">Liquor de Bean</a>
 
@@ -41,24 +41,24 @@
 
   <main>
     <!-- Section 1: Hero -->
-    <section id="hero" class="hero-section">
+    <section id="hero" class="hero-section snap-section">
       <div class="hero-overlay"></div>
       <div class="container hero-content" data-aos="fade-up">
         <p class="hero-badge">DAY 11:00–18:00 Coffee &amp; Dessert · NIGHT 18:00–23:00 Adult Only</p>
         <h1 class="hero-title">Sunlit Coffee by Day,<br>Spirited Moments by Night</h1>
         <p class="hero-desc">
-          낮에는 햇살 아래 여유로운 한 잔을, 밤에는 향신료와 전통 증류주가 어우러진
+          제주 애월의 낮에는 햇살 아래 여유로운 한 잔을, 밤에는 향신료와 전통 증류주가 어우러진
           시그니처 주류 커피로 하루를 마무리하는 공간, Liquor de Bean입니다.
         </p>
         <div class="hero-cta">
           <a href="#signature" class="btn-primary">시그니처 보기</a>
-          <a href="contact.html" class="btn-outline">방문 &amp; 대관 문의</a>
+          <a href="contact.html" class="btn-outline">예약 &amp; 문의하기</a>
         </div>
       </div>
     </section>
 
     <!-- Section 2: Brand Story -->
-    <section id="story" class="section story-section">
+    <section id="story" class="section story-section snap-section">
       <div class="container story-grid">
         <figure class="story-media" data-aos="fade-right">
           <img src="images/brand-story.jpg" alt="따뜻한 우드 톤의 Liquor de Bean 커피 바 전경">
@@ -73,7 +73,7 @@
             저녁 6시 이후에는 성인을 대상으로 일반 커피와 가벼운 주류 커피를 함께 선보입니다.
           </p>
           <p class="story-desc">
-            퇴근 후 술집은 부담스럽고 일반 카페는 아쉬운 날, 차분한 조명 아래서
+            퇴근 후 술집은 부담스럽고 일반 카페는 아쉬운 날, 애월의 차분한 밤 조명 아래서
             기분 좋게 하루를 닫을 수 있는 한 잔을 제안합니다.
           </p>
 
@@ -96,7 +96,7 @@
     </section>
 
     <!-- Section 3: Signature Spotlight (Swiper.js) -->
-    <section id="signature" class="section signature-section">
+    <section id="signature" class="section signature-section snap-section">
       <div class="container">
         <div class="section-header" data-aos="fade-up">
           <span class="section-label">SIGNATURE · NIGHT ONLY</span>
@@ -166,14 +166,14 @@
           </div>
 
           <div class="swiper-pagination"></div>
-          <div class="swiper-button-prev" aria-label="이전 슬라이드"></div>
-          <div class="swiper-button-next" aria-label="다음 슬라이드"></div>
+          <div class="swiper-button-prev"></div>
+          <div class="swiper-button-next"></div>
         </div>
       </div>
     </section>
 
     <!-- Section 4: Menu Lineup -->
-    <section id="menu" class="section menu-section">
+    <section id="menu" class="section menu-section snap-section">
       <div class="container">
         <div class="section-header" data-aos="fade-up">
           <span class="section-label">MENU LINEUP</span>
@@ -181,7 +181,7 @@
           <p class="section-subtitle">항목을 클릭하면 재료, 제공 시간대, 추천 페어링을 확인할 수 있습니다.</p>
         </div>
 
-        <div class="menu-tabs" role="tablist" aria-label="메뉴 카테고리">
+        <div class="menu-tabs">
           <button type="button" class="tab-btn is-active" data-category="all">All</button>
           <button type="button" class="tab-btn" data-category="classic">Classic</button>
           <button type="button" class="tab-btn" data-category="liquor">Liquor (Night)</button>
@@ -443,7 +443,7 @@
     </section>
 
     <!-- Section 5: Space & Visit -->
-    <section id="visit" class="section visit-section">
+    <section id="visit" class="section visit-section snap-section">
       <div class="container">
         <div class="section-header" data-aos="fade-up">
           <span class="section-label">SPACE &amp; VISIT</span>
@@ -467,7 +467,7 @@
             <dl class="info-list">
               <div class="info-row">
                 <dt>Address</dt>
-                <dd>서울특별시 성동구 연무장길 42, 2층 (가상 주소)</dd>
+                <dd>제주특별자치도 제주시 애월읍 애월해안로 422, 2층 (가상 주소)</dd>
               </div>
               <div class="info-row">
                 <dt>Day Hours</dt>
@@ -479,33 +479,44 @@
               </div>
               <div class="info-row">
                 <dt>Phone</dt>
-                <dd>02-1234-5678</dd>
+                <dd>064-123-4567</dd>
               </div>
               <div class="info-row">
                 <dt>Email</dt>
-                <dd>hello@liquordebean.kr</dd>
+                <dd>k1zang4@naver.com</dd>
               </div>
             </dl>
             <p class="visit-notice">※ 18시 이후 나이트 타임 이용 및 주류 커피 주문 시 신분증 확인이 진행됩니다.</p>
-            <a href="contact.html" class="btn-primary btn-full">예약 &amp; 대관 문의하기</a>
+            <a href="contact.html" class="btn-primary btn-full">예약 &amp; 문의하기</a>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
-    <div class="container footer-grid">
-      <div class="footer-brand">
-        <p class="footer-logo">Liquor de Bean</p>
-        <p class="footer-tagline">Sunlit Coffee by Day, Spirited Moments by Night</p>
-      </div>
-      <div class="footer-info">
-        <p>서울특별시 성동구 연무장길 42, 2층</p>
-        <p>Tel. 02-1234-5678 · Email. hello@liquordebean.kr</p>
-      </div>
-      <div class="footer-meta">
-        <p>Instagram @liquordebean.official</p>
+  <footer class="site-footer snap-section" id="siteFooter">
+    <div class="container footer-editorial">
+      <p class="footer-heading">CONTACT</p>
+
+      <div class="footer-center">
+        <div class="footer-block">
+          <p class="footer-sub-title">찾아오시는 길</p>
+          <p class="footer-line">리커 드 빈 : 제주특별자치도 제주시 애월읍 애월해안로 422, 2층</p>
+          <p class="footer-note">*입구 전용 주차 공간 이용 가능 · 18시 이후 성인 전용 운영</p>
+        </div>
+
+        <div class="footer-block footer-map-block">
+          <a href="https://map.naver.com/p/search/제주특별자치도%20제주시%20애월읍%20애월해안로" target="_blank" rel="noopener noreferrer" class="footer-map-link">
+            * Open Map
+          </a>
+        </div>
+
+        <div class="footer-block">
+          <p class="footer-sub-title">Contact</p>
+          <p class="footer-line">k1zang4@naver.com</p>
+          <p class="footer-line">064-123-4567</p>
+        </div>
+
         <p class="copyright">&copy; 2026 Liquor de Bean. 본 사이트는 과제용 가상 브랜드입니다.</p>
       </div>
     </div>
@@ -516,7 +527,7 @@
     <div class="modal-box">
       <button type="button" class="modal-close" id="closeMenuModal" aria-label="모달 닫기">&times;</button>
       <p class="modal-eng" id="modalMenuEng"></p>
-      <h3 class="modal-title" id="modalMenuTitle"></h3>
+      <h3 class="modal-title" id="modalMenuTitle">메뉴 상세</h3>
       <p class="modal-price" id="modalMenuPrice"></p>
       <p class="modal-desc" id="modalMenuDesc"></p>
       <dl class="modal-meta">
