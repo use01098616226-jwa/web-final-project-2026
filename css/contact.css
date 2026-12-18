@@ -1,0 +1,265 @@
+/* Page Banner (Dark Photo Header Matching Transparent Black Navbar) */
+.page-banner {
+  position: relative;
+  padding: 158px 0 84px;
+  text-align: center;
+  background-image: url("../images/space-night.jpg");
+  background-size: cover;
+  background-position: center;
+  color: #ffffff;
+}
+
+.page-banner-overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(17, 17, 17, 0.62);
+}
+
+.page-banner-content {
+  position: relative;
+  z-index: 1;
+}
+
+.page-banner .section-label {
+  color: rgba(255, 255, 255, 0.78);
+}
+
+.page-title {
+  font-family: var(--font-serif);
+  font-size: 2.6rem;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+  margin-bottom: 14px;
+  color: #ffffff;
+}
+
+.page-desc {
+  color: rgba(255, 255, 255, 0.88);
+  max-width: 580px;
+  margin: 0 auto;
+  font-size: 0.94rem;
+}
+
+/* Single Centered Reservation / Inquiry Section */
+.contact-container {
+  max-width: 760px;
+}
+
+.contact-mode-tabs {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  border-bottom: 1px solid var(--border-color);
+  margin-bottom: 44px;
+}
+
+.contact-tab-btn {
+  position: relative;
+  padding: 18px 12px;
+  font-size: 0.88rem;
+  font-weight: 400;
+  letter-spacing: 0.14em;
+  color: var(--text-muted);
+  transition: color 0.25s ease;
+}
+
+.contact-tab-btn::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -1px;
+  width: 0;
+  height: 2px;
+  background-color: var(--border-strong);
+  transition: width 0.3s ease;
+}
+
+.contact-tab-btn:hover,
+.contact-tab-btn.is-active {
+  color: var(--text-main);
+  font-weight: 500;
+}
+
+.contact-tab-btn.is-active::after {
+  width: 100%;
+}
+
+.contact-panel {
+  display: none;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: opacity 0.28s ease, transform 0.28s ease;
+}
+
+.contact-panel.is-active {
+  display: block;
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.panel-header {
+  margin-bottom: 24px;
+}
+
+.form-box-title {
+  font-family: var(--font-serif);
+  font-size: 1.65rem;
+  font-weight: 400;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.panel-desc {
+  font-size: 0.9rem;
+  color: var(--text-sub);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  border-top: 1px solid var(--border-strong);
+  padding-top: 32px;
+}
+
+.form-row-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-group label {
+  font-size: 0.82rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--text-main);
+}
+
+.required {
+  color: var(--error-color);
+}
+
+.form-group input[type="text"],
+.form-group input[type="email"],
+.form-group input[type="tel"],
+.form-group select,
+.form-group textarea {
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: 0;
+  border: 1px solid var(--border-color);
+  background-color: var(--bg-card);
+  color: var(--text-main);
+  font-size: 0.92rem;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--border-strong);
+}
+
+.form-group input.is-error,
+.form-group select.is-error,
+.form-group textarea.is-error {
+  border-color: var(--error-color);
+}
+
+.error-msg {
+  min-height: 18px;
+  font-size: 0.8rem;
+  color: var(--error-color);
+}
+
+.checkbox-wrap {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+
+.checkbox-wrap input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  margin-top: 4px;
+  accent-color: var(--border-strong);
+  cursor: pointer;
+}
+
+.checkbox-wrap label {
+  font-weight: 300;
+  font-size: 0.86rem;
+  letter-spacing: 0;
+  color: var(--text-sub);
+  cursor: pointer;
+}
+
+/* Flatpickr Dark Mode Readability */
+body.dark-mode .flatpickr-calendar {
+  background: #1f1e1c;
+  border: 1px solid #32302c;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+}
+
+body.dark-mode .flatpickr-months .flatpickr-month,
+body.dark-mode .flatpickr-weekdays,
+body.dark-mode span.flatpickr-weekday,
+body.dark-mode .flatpickr-current-month .flatpickr-monthDropdown-months,
+body.dark-mode .flatpickr-current-month input.cur-year {
+  background: #1f1e1c;
+  color: #f5f3ef;
+}
+
+body.dark-mode .flatpickr-months .flatpickr-prev-month,
+body.dark-mode .flatpickr-months .flatpickr-next-month {
+  fill: #f5f3ef;
+}
+
+body.dark-mode .flatpickr-day {
+  color: #f5f3ef;
+}
+
+body.dark-mode .flatpickr-day.flatpickr-disabled,
+body.dark-mode .flatpickr-day.prevMonthDay,
+body.dark-mode .flatpickr-day.nextMonthDay {
+  color: #5d5852;
+}
+
+body.dark-mode .flatpickr-day:hover {
+  background: #2d2b27;
+  border-color: #c9ae85;
+}
+
+body.dark-mode .flatpickr-day.selected {
+  background: #c9ae85;
+  border-color: #c9ae85;
+  color: #111111;
+}
+
+/* Responsive: Mobile (<= 767px) */
+@media (max-width: 767px) {
+  .page-banner {
+    padding: 120px 0 60px;
+  }
+
+  .page-title {
+    font-size: 1.95rem;
+  }
+
+  .contact-tab-btn {
+    font-size: 0.78rem;
+    letter-spacing: 0.08em;
+    padding: 14px 6px;
+  }
+
+  .form-row-2 {
+    grid-template-columns: 1fr;
+  }
+}
